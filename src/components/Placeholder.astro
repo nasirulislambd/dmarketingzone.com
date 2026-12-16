@@ -3,6 +3,8 @@
   Placeholder: a visible marker for information we do not have yet.
   Every placeholder is also listed in TODO.md.
   Search the code for "<Placeholder" to find them all.
+  It only shows while you run the site locally (npm run dev).
+  The live site never shows these boxes to visitors.
 */
 interface Props {
   note: string;
@@ -11,8 +13,10 @@ interface Props {
 }
 const { note, block = false, class: className = '' } = Astro.props;
 const Tag = block ? 'div' : 'span';
+const show = import.meta.env.DEV;
 ---
 
+{show && (
 <Tag
   class:list={[
     'rounded-md border border-dashed border-placeholder-ink/50 bg-placeholder px-2 py-1 font-mono text-xs text-placeholder-ink',
@@ -23,3 +27,4 @@ const Tag = block ? 'div' : 'span';
 >
   [PLACEHOLDER: {note}]
 </Tag>
+)}

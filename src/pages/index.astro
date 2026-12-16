@@ -27,8 +27,8 @@ const [featuredReview, ...otherReviews] = [
 ---
 
 <BaseLayout
-  title="DMarketing Zone | Halal E-commerce Social Media & Marketing Agency"
-  description="Social media strategy, product content, Ramadan & Eid campaigns and monthly reports for halal food, modest fashion, organic, supplement and ethical e-commerce brands."
+  title="DMarketing Zone | Halal E-commerce Social Media Agency"
+  description="Social media strategy, product content, Ramadan & Eid campaigns and monthly reports for halal food, modest fashion, organic and ethical e-commerce brands."
 >
   <!-- HERO -->
   <section class="relative overflow-hidden" aria-labelledby="hero-title">
@@ -44,7 +44,7 @@ const [featuredReview, ...otherReviews] = [
         <p class="mt-7 max-w-xl text-lg text-neutral-muted sm:text-xl">{hero.subtitle}</p>
         <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
           <Button href={strategyCallLink} size="lg">{hero.primaryCta}</Button>
-          <Button href="/work" variant="outline" size="lg">{hero.secondaryCta}</Button>
+          <Button href="/work/" variant="outline" size="lg">{hero.secondaryCta}</Button>
         </div>
         <p class="mt-8 flex items-center gap-3 text-sm text-neutral-muted">
           <span class="flex gap-0.5 text-brand-green" aria-hidden="true">
@@ -112,7 +112,7 @@ const [featuredReview, ...otherReviews] = [
         <div class="lg:sticky lg:top-32">
           <SectionHeading id="serve-title" eyebrow={whoWeServe.eyebrow} title={whoWeServe.title} intro={whoWeServe.intro} />
           <p class="mt-6 text-neutral-muted">
-            Not sure if you’re a fit? <a href="/contact" class="link-underline">Tell us about your brand</a>.
+            Not sure if you’re a fit? <a href="/contact/" class="link-underline">Tell us about your brand</a>.
           </p>
         </div>
       </div>
@@ -140,12 +140,12 @@ const [featuredReview, ...otherReviews] = [
     <div class="container-site">
       <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <SectionHeading id="services-title" eyebrow={services.eyebrow} title={services.title} intro={services.intro} />
-        <Button href="/services" variant="outline">All services</Button>
+        <Button href="/services/" variant="outline">All services</Button>
       </div>
 
       <div class="mt-12 grid gap-4 md:grid-cols-2 lg:auto-rows-[minmax(13rem,auto)] lg:grid-cols-4">
         <!-- Strategy: the anchor service -->
-        <a href="/services#strategy" class="group on-dark relative overflow-hidden rounded-3xl bg-brand-green-dark p-8 text-white md:col-span-2 lg:row-span-2">
+        <a href="/services/#strategy" class="group on-dark relative overflow-hidden rounded-3xl bg-brand-green-dark p-8 text-white md:col-span-2 lg:row-span-2">
           <GrowthLine class="absolute -right-8 -bottom-6 w-72 text-brand-green transition-colors duration-500 group-hover:text-brand-lime" strokeWidth={14} />
           <span class="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-lime text-brand-green-dark">
             <Icon name="target" size={28} />
@@ -158,7 +158,7 @@ const [featuredReview, ...otherReviews] = [
         </a>
 
         <!-- Content & Reels with a real Reel still -->
-        <a href="/services#content" class="group card relative flex flex-col overflow-hidden p-6 transition-shadow hover:shadow-xl lg:row-span-2">
+        <a href="/services/#content" class="group card relative flex flex-col overflow-hidden p-6 transition-shadow hover:shadow-xl lg:row-span-2">
           <div class="relative -mx-6 -mt-6 mb-6 h-44 overflow-hidden bg-brand-green-tint lg:h-56">
             <img src="/media/reels/kanz-reel-poster.jpg" alt="" width="540" height="960" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-[50%_35%] transition-transform duration-700 group-hover:scale-105" />
             <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-brand-green-dark">
@@ -169,14 +169,14 @@ const [featuredReview, ...otherReviews] = [
           <p class="mt-2 text-neutral-muted">{serviceBy('content').text}</p>
         </a>
 
-        <a href="/services#organic-growth" class="group card p-6 transition-shadow hover:shadow-xl">
+        <a href="/services/#organic-growth" class="group card p-6 transition-shadow hover:shadow-xl">
           <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-green-tint text-brand-green transition-colors group-hover:bg-brand-lime group-hover:text-brand-green-dark"><Icon name="sprout" size={24} /></span>
           <h3 class="mt-5 text-xl font-bold">{serviceBy('organic-growth').title}</h3>
           <p class="mt-2 text-neutral-muted">{serviceBy('organic-growth').text}</p>
         </a>
 
         <!-- Reports with a small decorative bar chart -->
-        <a href="/services#reports" class="group card flex flex-col p-6 transition-shadow hover:shadow-xl">
+        <a href="/services/#reports" class="group card flex flex-col p-6 transition-shadow hover:shadow-xl">
           <div class="flex h-12 items-end gap-1.5" aria-hidden="true">
             {[30, 45, 40, 62, 78, 100].map((h, i) => (
               <span class:list={['w-3 rounded-t-md transition-all duration-500', i === 5 ? 'bg-brand-lime' : 'bg-brand-green/25 group-hover:bg-brand-green/40']} style={`height:${h}%`}></span>
@@ -186,32 +186,26 @@ const [featuredReview, ...otherReviews] = [
           <p class="mt-2 text-neutral-muted">{serviceBy('reports').text}</p>
         </a>
 
-        <a href="/services#ramadan-eid" class="group relative overflow-hidden rounded-3xl bg-brand-lime-tint p-6 transition-shadow hover:shadow-xl md:col-span-2">
+        <a href="/services/#ramadan-eid" class="group relative overflow-hidden rounded-3xl bg-brand-lime-tint p-6 transition-shadow hover:shadow-xl md:col-span-2">
           <span class="absolute -top-6 -right-6 text-brand-lime/60 transition-transform duration-700 group-hover:rotate-12" aria-hidden="true"><Icon name="moon" size={150} strokeWidth={1.25} /></span>
           <p class="relative text-sm font-bold text-brand-green">Seasonal speciality</p>
           <h3 class="relative mt-2 max-w-sm text-2xl font-bold">{serviceBy('ramadan-eid').title}</h3>
           <p class="relative mt-2 max-w-md text-neutral-muted">{serviceBy('ramadan-eid').text}</p>
         </a>
 
-        <a href="/services#ai-workflow" class="group card p-6 transition-shadow hover:shadow-xl">
+        <a href="/services/#ai-workflow" class="group card p-6 transition-shadow hover:shadow-xl">
           <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-green-tint text-brand-green transition-colors group-hover:bg-brand-lime group-hover:text-brand-green-dark"><Icon name="wand-sparkles" size={24} /></span>
           <h3 class="mt-5 text-xl font-bold">{serviceBy('ai-workflow').title}</h3>
           <p class="mt-2 text-neutral-muted">{serviceBy('ai-workflow').text}</p>
         </a>
 
-        <a href="/services#paid-ads" class="group card p-6 transition-shadow hover:shadow-xl">
+        <a href="/services/#paid-ads" class="group card p-6 transition-shadow hover:shadow-xl">
           <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-green-tint text-brand-green transition-colors group-hover:bg-brand-lime group-hover:text-brand-green-dark"><Icon name="megaphone" size={24} /></span>
           <h3 class="mt-5 text-xl font-bold">{serviceBy('paid-ads').title}</h3>
           <p class="mt-2 text-neutral-muted">{serviceBy('paid-ads').text}</p>
         </a>
 
       </div>
-        <div class="flex flex-col gap-4 mt-4 rounded-3xl border-2 border-dashed border-neutral-line p-6 lg:flex-row lg:items-center">
-          <p class="inline-flex w-fit shrink-0 rounded-full bg-brand-green-dark px-3 py-1 text-xs font-bold tracking-wide text-white uppercase">Coming soon</p>
-          <ul class="flex flex-wrap gap-2">
-            {services.comingSoon.map((c) => <li class="rounded-full bg-neutral-light px-3 py-1.5 text-sm text-neutral-muted">{c}</li>)}
-          </ul>
-        </div>
     </div>
   </section>
 
@@ -249,7 +243,7 @@ const [featuredReview, ...otherReviews] = [
     <div class="container-site">
       <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <SectionHeading id="work-title" eyebrow={featuredWork.eyebrow} title={featuredWork.title} intro={featuredWork.intro} />
-        <Button href="/work" variant="outline">See all our work</Button>
+        <Button href="/work/" variant="outline">See all our work</Button>
       </div>
 
       <div class="mt-12 grid gap-4 md:grid-cols-12">
@@ -260,7 +254,7 @@ const [featuredReview, ...otherReviews] = [
             { p: barakah, span: 'md:col-span-6', aspect: 'aspect-[4/5] md:aspect-square' },
             { p: zaytoun, span: 'md:col-span-6', aspect: 'aspect-[4/5] md:aspect-square' },
           ].map(({ p, span, aspect }) => (
-            <a href={`/work#${p.slug}`} class:list={['group relative block overflow-hidden rounded-3xl bg-brand-green-dark', span]}>
+            <a href={`/work/#${p.slug}`} class:list={['group relative block overflow-hidden rounded-3xl bg-brand-green-dark', span]}>
               <Image
                 src={p.cover!.src}
                 alt={p.cover!.alt}
@@ -298,7 +292,7 @@ const [featuredReview, ...otherReviews] = [
             <Highlight text={ramadanBanner.title} onDark />
           </h2>
           <p class="mt-5 max-w-xl text-lg text-white/80">{ramadanBanner.text}</p>
-          <div class="mt-9"><Button href="/ramadan-eid-2027" size="lg">{ramadanBanner.cta}</Button></div>
+          <div class="mt-9"><Button href="/ramadan-eid-2027/" size="lg">{ramadanBanner.cta}</Button></div>
         </div>
         <ol class="relative space-y-0 lg:col-span-5 lg:self-center" aria-label="Season timeline">
           {

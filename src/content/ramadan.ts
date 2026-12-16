@@ -9,7 +9,7 @@ export const ramadanPage = {
   intro:
     'Ramadan and Eid are the biggest sales season of the year for halal brands. We plan your calendar, offers and content early, so you can focus on your customers when the month begins.',
   cta: 'Get Your Ramadan Plan',
-  ctaHref: '/contact?service=ramadan',
+  ctaHref: '/contact/?service=ramadan',
   whatsappText: 'Assalamu alaikum, I’m interested in the Early-Bird Ramadan & Eid 2027 package.',
 };
 

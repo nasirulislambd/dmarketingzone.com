@@ -58,10 +58,10 @@ export const stats = [
 
 export const nav = [
   { label: 'Home', href: '/' },
-  { label: 'Services', href: '/services' },
-  { label: 'Work', href: '/work' },
-  { label: 'About', href: '/about' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Services', href: '/services/' },
+  { label: 'Work', href: '/work/' },
+  { label: 'About', href: '/about/' },
+  { label: 'Contact', href: '/contact/' },
 ];
 
 /*
@@ -85,4 +85,4 @@ export const whatsappLink = site.whatsapp ? `https://wa.me/${site.whatsapp}` : n
 /** WhatsApp link with a ready-made first message */
 export const whatsappWith = (text: string) =>
   site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}` : null;
-export const strategyCallLink = site.bookingUrl ?? '/contact';
+export const strategyCallLink = site.bookingUrl ?? '/contact/';

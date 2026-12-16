@@ -25,8 +25,8 @@ const groups: { id: string; title: string; intro: string; items: Project[] }[] =
 ---
 
 <BaseLayout
-  title="Our Work | Halal Brand Social Media Portfolio"
-  description="Social media content for halal and ethical brands: Kanz (modest menswear), A La Turca (restaurant), Hebah, Our Little Muslims, plus clearly labelled concept projects."
+  title="Halal Brand Social Media Portfolio"
+  description="Posts, carousels and Reels for halal and ethical brands such as Kanz and A La Turca, plus clearly labelled concept projects."
 >
   <PageHero eyebrow="Our work" title="Content we’ve made for *halal* brands" intro="Product posts, carousels and Reels for real clients, plus concept projects that show how we would launch a halal brand.">
     <div class="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filter by category" data-filters>
@@ -71,6 +71,7 @@ const groups: { id: string; title: string; intro: string; items: Project[] }[] =
                       <p class="mt-6 rounded-2xl border-l-4 border-brand-lime bg-brand-lime-tint px-4 py-3 text-sm font-semibold text-brand-green-dark">{p.label}</p>
                     )}
                   </div>
+                  {(p.cover || import.meta.env.DEV) && (
                   <div class="lg:col-span-8">
                     {p.cover ? (
                       <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -91,6 +92,7 @@ const groups: { id: string; title: string; intro: string; items: Project[] }[] =
                       </div>
                     )}
                   </div>
+                  )}
                 </div>
               </article>
             ))}

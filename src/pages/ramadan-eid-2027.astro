@@ -19,8 +19,8 @@ const barakah = getProject('barakah-bites');
 ---
 
 <BaseLayout
-  title="Ramadan & Eid 2027 Marketing Campaign Planning for Halal Brands"
-  description="Early-Bird Ramadan & Eid 2027 package for halal e-commerce brands. Ramadan is expected around 8 February 2027. Plan your campaign calendar, offers and content early."
+  title="Ramadan 2027 Marketing for Halal Brands"
+  description="Early-Bird Ramadan & Eid 2027 package for halal brands. Ramadan is expected around 8 February 2027. Plan your calendar, offers and content early."
   minimalNav
   headerCta={{ label: ramadanPage.cta, href: ramadanPage.ctaHref }}
 >
@@ -91,11 +91,12 @@ const barakah = getProject('barakah-bites');
       <div class="card flex flex-col justify-between p-8 sm:p-12 lg:col-span-5">
         <div>
           <p class="eyebrow">Early-Bird price</p>
-          <div class="mt-6 space-y-3">
+          <p class="mt-6 font-display text-4xl font-bold text-brand-green-dark">Custom quote</p>
+          <div class="mt-3 space-y-3">
             <Placeholder note="Early-Bird price" block />
             <Placeholder note="Early-Bird deadline" block />
           </div>
-          <p class="mt-6 text-neutral-muted">Tell us about your brand and we’ll send you the package details and a quote.</p>
+          <p class="mt-6 text-neutral-muted">The price depends on how many posts, Reels and platforms you need. Tell us about your brand and products, and we’ll send you the package details and a clear quote.</p>
         </div>
         <div class="mt-8"><Button href={ramadanPage.ctaHref} size="lg" class="w-full sm:w-auto">{ramadanPage.cta}</Button></div>
       </div>
@@ -136,7 +137,7 @@ const barakah = getProject('barakah-bites');
         }
       </ul>
       <div class="mt-10 grid gap-4 md:grid-cols-2">
-        <a href="/work#kanz" class="group card grid overflow-hidden sm:grid-cols-2">
+        <a href="/work/#kanz" class="group card grid overflow-hidden sm:grid-cols-2">
           <Image src={kanzEid.src} alt={kanzEid.alt} widths={[320, 480]} sizes="(min-width: 768px) 280px, 100vw" class="aspect-[4/5] h-full w-full object-cover" />
           <div class="p-6">
             <span class="inline-block rounded-full bg-brand-lime px-3 py-1 text-xs font-bold text-brand-green-dark uppercase">Client work</span>
@@ -144,7 +145,7 @@ const barakah = getProject('barakah-bites');
             <p class="mt-2 text-neutral-muted">An Eid giveaway campaign for Kanz, a modest menswear and Islamic traditional fashion brand.</p>
           </div>
         </a>
-        <a href="/work#barakah-bites" class="group card grid overflow-hidden sm:grid-cols-2">
+        <a href="/work/#barakah-bites" class="group card grid overflow-hidden sm:grid-cols-2">
           <Image src={barakah.cover!.src} alt={barakah.cover!.alt} widths={[320, 480]} sizes="(min-width: 768px) 280px, 100vw" class="aspect-[4/5] h-full w-full object-cover" />
           <div class="p-6">
             <span class="inline-block rounded-full bg-brand-green-dark px-3 py-1 text-xs font-bold text-white uppercase">{CONCEPT_LABEL}</span>

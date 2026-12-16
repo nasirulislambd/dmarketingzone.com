@@ -12,7 +12,7 @@ export const hero = {
   eyebrow: 'Halal & ethical e-commerce marketing',
   title: 'Social media & marketing for *halal* and ethical e‑commerce brands', // uses a non-breaking hyphen in "e‑commerce" so it never splits across lines
   subtitle:
-    'Strategy, product content, Ramadan & Eid campaigns and monthly reports for halal food, modest fashion, organic food, supplement and ethical brands. We only work in this niche, so we speak your customers’ language.',
+    'Strategy, product content, Ramadan & Eid campaigns and monthly reports for halal food, modest fashion, organic food, supplement and ethical brands. We focus on this niche, so we understand what your customers check before they buy.',
   primaryCta: 'Book a Free Strategy Call',
   secondaryCta: 'See Our Work',
   // Short proof line under the buttons
@@ -123,7 +123,7 @@ export const whyUs = {
     {
       icon: 'shirt',
       title: 'Modest fashion styling knowledge',
-      text: 'Content that respects modesty and still sells.',
+      text: 'We know how modest fashion buyers want clothes styled and shown, from layering to how a model is framed.',
     },
     {
       icon: 'calendar-days',
@@ -222,12 +222,6 @@ export const testimonials: { quote: string; name: string; location?: string; sou
     quote:
       'I have been working with Nasiru since early summer, and I am pleased with the work we have produced. I am a personal trainer who needs assistance with all things social, and he has been proactive with the work he has produced.',
     name: 'Personal training business owner',
-    location: 'United States',
-    source: 'Fiverr review',
-  },
-  {
-    quote: "I live he's working organized and always in the loop great communication",
-    name: 'Fiverr client',
     location: 'United States',
     source: 'Fiverr review',
   },

@@ -5,7 +5,7 @@
 
 export const aboutPage = {
   eyebrow: 'About us',
-  title: 'We only work with *halal* & ethical brands',
+  title: 'We focus on *halal* & ethical brands',
   intro: 'DMarketing Zone is a social media and marketing agency based in Rangpur, Bangladesh, serving halal and ethical e‑commerce brands worldwide.',
 };
 
@@ -15,7 +15,7 @@ export const story = {
     'Halal and ethical brands sell to careful buyers. People check ingredients, certification and values before they buy, and they expect modest, respectful visuals. A general “we do everything” agency often misses this, and posting without a plan rarely builds trust.',
   answerTitle: 'Our answer',
   answer:
-    'So we chose to focus. We work only with halal and ethical e‑commerce brands, and we bring strategy, content, seasonal campaigns and monthly reporting together in one place. Because this is our niche, we speak your customers’ language.',
+    'So we chose a niche. We focus on halal and ethical e‑commerce brands, and we bring strategy, content, seasonal campaigns and monthly reporting together in one place. Because this is our niche, we speak your customers’ language.',
 };
 
 export const founder = {

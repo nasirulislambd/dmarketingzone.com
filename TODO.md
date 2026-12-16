@@ -1,21 +1,23 @@
 # TODO: placeholders & open decisions
 
 The running list of everything the website still needs. Nothing here should be guessed.
-When an item is done, tick it `[x]`. Anything still missing shows on the site as a yellow `[PLACEHOLDER: ...]` box.
+When an item is done, tick it `[x]`. Anything still missing shows as a yellow `[PLACEHOLDER: ...]` box only when you run the site locally (`npm run dev`). Visitors on the live site never see these boxes.
 
 Most items are changed in one place: `src/content/site.ts` (contact, links), the other files in
 `src/content/` (page text), or `src/styles/global.css` (colors and fonts).
 
-Last updated: 25 Nov 2026 (site merged into main; first Cloudflare Pages production deploy)
+Last updated: 16 Dec 2026 (site live on dmarketingzone.com; placeholder boxes now hidden on the live site)
 
 ---
 
 ## 1. Must have before launch
 
 - [ ] **Web3Forms access key** for the contact form: create a NEW key at web3forms.com with hello@dmarketingzone.com (the key decides which inbox gets the messages, so don't reuse the personal-site key). Add it in Cloudflare Pages as the variable `PUBLIC_WEB3FORMS_KEY`, then redeploy. Until then the form shows "not connected yet" and points people to WhatsApp/email.
-- [ ] **Hosting**: Cloudflare Pages, connected to this GitHub repo (chosen 25 Nov 2026). Steps in README.md → "Deploy on Cloudflare Pages".
-- [ ] **Domain DNS**: point dmarketingzone.com to the chosen host.
-- [ ] **Privacy Policy**: general template only. Have it reviewed, then fill the date, hosting provider, analytics and retention placeholders.
+- [x] **Hosting**: Cloudflare Pages, connected to this GitHub repo (chosen 25 Nov 2026). Steps in README.md → "Deploy on Cloudflare Pages".
+- [x] **Domain DNS**: dmarketingzone.com points to Cloudflare Pages (16 Dec 2026).
+- [ ] **www redirect**: add a Cloudflare Redirect Rule so www.dmarketingzone.com goes to dmarketingzone.com (301).
+- [ ] **Google Search Console**: add the domain and submit https://dmarketingzone.com/sitemap-index.xml.
+- [ ] **Privacy Policy**: general template only. Have it reviewed, then fill the analytics and retention placeholders. (Date set to 16 Dec 2026.)
 
 ## 2. Content to confirm or supply
 
@@ -26,8 +28,8 @@ Last updated: 25 Nov 2026 (site merged into main; first Cloudflare Pages product
 - [ ] **Services page**: review the "Who it's for" and "What's included" drafts and the FAQ answers (`src/content/services.ts`).
 - [ ] **Pricing**: package names and prices, or keep "Get a custom quote".
 - [ ] **Contact form budget ranges**: confirm the drafted ranges (`src/content/contact.ts`).
-- [ ] **Ramadan & Eid 2027 package**: full list of what's included, Early-Bird price, deadline, and number of slots only if genuinely limited (`src/content/ramadan.ts`).
-- [ ] **Hebah** and **Our Little Muslims**: work visuals (they show a placeholder on the Work page).
+- [ ] **Ramadan & Eid 2027 package** (page shows "Custom quote" until set): full list of what's included, Early-Bird price, deadline, and number of slots only if genuinely limited (`src/content/ramadan.ts`).
+- [ ] **Hebah** and **Our Little Muslims**: work visuals (on the live Work page they show as text only until images are added).
 - [ ] **Case studies**: for each client, the challenge, what we did and real results (real numbers only).
 - [ ] **Fiverr agency profile URL** → `site.fiverrUrl` (makes "Rated 4.9★ from 93 reviews on Fiverr" a link).
 - [ ] **Strategy-call booking link** (e.g. Calendly), optional. Until set, "Book a Free Strategy Call" goes to /contact.
