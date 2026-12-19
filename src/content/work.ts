@@ -96,30 +96,6 @@ export const projects: Project[] = [
     reel: { src: '/media/reels/a-la-turca-reel.mp4', poster: '/media/reels/a-la-turca-reel-poster.jpg', title: 'A La Turca kitchen Reel' },
   },
   {
-    slug: 'hebah',
-    name: 'Hebah',
-    type: 'client',
-    category: 'Islamic fitness coach',
-    filter: 'Fitness',
-    summary: 'We edited Instagram Reels for Hebah, an Islamic fitness coach.',
-    work: ['Instagram Reel editing'],
-    // [PLACEHOLDER] add images to src/assets/work/hebah/ and import them above
-    cover: null,
-    gallery: [],
-  },
-  {
-    slug: 'our-little-muslims',
-    name: 'Our Little Muslims',
-    type: 'client',
-    category: 'Muslim education & parenting content',
-    filter: 'Education',
-    summary: 'We created content for Our Little Muslims, a Muslim education and parenting brand.',
-    work: ['Content creation'],
-    // [PLACEHOLDER] add images to src/assets/work/our-little-muslims/ and import them above
-    cover: null,
-    gallery: [],
-  },
-  {
     slug: 'barakah-bites',
     name: 'Barakah Bites',
     type: 'concept',

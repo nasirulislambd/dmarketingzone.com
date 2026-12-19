@@ -220,7 +220,7 @@ export const testimonials: { quote: string; name: string; location?: string; sou
   },
   {
     quote:
-      'I have been working with Nasiru since early summer, and I am pleased with the work we have produced. I am a personal trainer who needs assistance with all things social, and he has been proactive with the work he has produced.',
+      'I have been working with Nasir since early summer, and I am pleased with the work we have produced. I am a personal trainer who needs assistance with all things social, and he has been proactive with the work he has produced.',
     name: 'Personal training business owner',
     location: 'United States',
     source: 'Fiverr review',

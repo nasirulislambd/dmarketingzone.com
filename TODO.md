@@ -29,7 +29,6 @@ Last updated: 16 Dec 2026 (site live on dmarketingzone.com; placeholder boxes no
 - [ ] **Pricing**: package names and prices, or keep "Get a custom quote".
 - [ ] **Contact form budget ranges**: confirm the drafted ranges (`src/content/contact.ts`).
 - [ ] **Ramadan & Eid 2027 package** (page shows "Custom quote" until set): full list of what's included, Early-Bird price, deadline, and number of slots only if genuinely limited (`src/content/ramadan.ts`).
-- [ ] **Hebah** and **Our Little Muslims**: work visuals (on the live Work page they show as text only until images are added).
 - [ ] **Case studies**: for each client, the challenge, what we did and real results (real numbers only).
 - [ ] **Fiverr agency profile URL** → `site.fiverrUrl` (makes "Rated 4.9★ from 93 reviews on Fiverr" a link).
 - [ ] **Strategy-call booking link** (e.g. Calendly), optional. Until set, "Book a Free Strategy Call" goes to /contact.
