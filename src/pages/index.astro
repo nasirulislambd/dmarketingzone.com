@@ -16,6 +16,8 @@ const kanz = getProject('kanz');
 const turca = getProject('a-la-turca');
 const barakah = getProject('barakah-bites');
 const zaytoun = getProject('zaytoun-skincare');
+const hebah = getProject('hebah');
+const olm = getProject('our-little-muslims');
 
 const serviceBy = (slug: string) => services.items.find((s) => s.slug === slug)!;
 const [featuredReview, ...otherReviews] = [
@@ -272,6 +274,10 @@ const [featuredReview, ...otherReviews] = [
           ))
         }
       </div>
+      <p class="mt-8 text-neutral-muted">
+        We have also worked with <strong class="text-brand-green-dark">{hebah.name}</strong> (Instagram Reel editing) and{' '}
+        <strong class="text-brand-green-dark">{olm.name}</strong> (content creation).
+      </p>
     </div>
   </section>
 

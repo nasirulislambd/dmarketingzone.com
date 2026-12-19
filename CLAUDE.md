@@ -40,7 +40,7 @@ Keep dependencies minimal. No heavy UI libraries unless there is a clear need.
 - "Who we serve": 5 niche cards (halal food, modest fashion, organic food & supplements, Islamic lifestyle & education, halal cosmetics & skincare)
 - Services overview (6–7 cards linking to /services)
 - "Why us": the 5 edges from BRAND_CONTEXT.md §2
-- Featured work (Kanz, A La Turca + concept projects clearly labelled; Hebah and Our Little Muslims removed Dec 2026 until visuals exist)
+- Featured work (Kanz, Hebah, Our Little Muslims + concept projects clearly labelled)
 - Ramadan & Eid 2027 banner linking to /ramadan-eid-2027
 - How we work: a simple 3–4 step process `[PLACEHOLDER: confirm steps]`
 - Testimonials `[PLACEHOLDER: real, permitted only, or hide the section]`
@@ -55,7 +55,7 @@ Keep dependencies minimal. No heavy UI libraries unless there is a clear need.
 - FAQ section
 
 ### 3. Work (`/work`)
-- **Client Work:** Kanz, A La Turca (Hebah and Our Little Muslims removed Dec 2026 until visuals exist; case study pages at `/work/<slug>` when details are ready)
+- **Client Work:** Kanz, Hebah, Our Little Muslims (case study pages at `/work/<slug>` when details are ready)
 - **Concept Projects:** Barakah Bites, Zaytoun Skincare, each with a visible "Concept Project: not a real client" label on the card AND on the detail page
 - Filter by category (optional)
 
