@@ -10,7 +10,7 @@ import { niches, serviceOptions, budgets } from '../content/contact';
 const accessKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 const wa = whatsappWith('Assalamu alaikum, I’d like to talk about social media for my brand.');
 const a = site.address;
-const field = 'mt-2 block w-full rounded-2xl border border-neutral-line bg-white px-4 py-3 text-base text-neutral-dark transition-colors placeholder:text-neutral-muted/70 hover:border-brand-green/50 focus:border-brand-green focus:outline-none focus:ring-4 focus:ring-brand-lime/40';
+const field = 'mt-2 block w-full rounded-2xl border border-neutral-line bg-white px-4 py-3 text-base text-neutral-dark transition-colors placeholder:text-neutral-muted hover:border-brand-green/50 focus:border-brand-green focus:outline-none focus:ring-4 focus:ring-brand-lime/40';
 const label = 'block font-semibold text-brand-green-dark';
 ---
 
@@ -80,7 +80,7 @@ const label = 'block font-semibold text-brand-green-dark';
             </button>
           </div>
 
-          <div class="hidden rounded-2xl bg-brand-lime-tint p-5 sm:col-span-2" role="status" data-success>
+          <div class="hidden rounded-2xl bg-brand-lime-tint p-5 sm:col-span-2" role="status" tabindex="-1" data-success>
             <p class="flex items-center gap-2 font-bold text-brand-green-dark"><Icon name="circle-check" size={20} /> Thank you, your message has been sent.</p>
             <p class="mt-1 text-neutral-muted">We’ll get back to you soon, in sha Allah. For a faster reply, message us on WhatsApp.</p>
           </div>

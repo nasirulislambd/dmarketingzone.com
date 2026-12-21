@@ -6,16 +6,16 @@ When an item is done, tick it `[x]`. Anything still missing shows as a yellow `[
 Most items are changed in one place: `src/content/site.ts` (contact, links), the other files in
 `src/content/` (page text), or `src/styles/global.css` (colors and fonts).
 
-Last updated: 16 Dec 2026 (site live on dmarketingzone.com; placeholder boxes now hidden on the live site)
+Last updated: 22 Dec 2026 (senior review: SEO, speed, accessibility and security fixes)
 
 ---
 
 ## 1. Must have before launch
 
-- [ ] **Web3Forms access key** for the contact form: create a NEW key at web3forms.com with hello@dmarketingzone.com (the key decides which inbox gets the messages, so don't reuse the personal-site key). Add it in Cloudflare Pages as the variable `PUBLIC_WEB3FORMS_KEY`, then redeploy. Until then the form shows "not connected yet" and points people to WhatsApp/email.
+- [x] **Web3Forms access key**: form "DMarketing Zone Contact" sends to the agency Gmail; key set in Cloudflare Pages as `PUBLIC_WEB3FORMS_KEY` (16 Dec 2026, tested).
 - [x] **Hosting**: Cloudflare Pages, connected to this GitHub repo (chosen 25 Nov 2026). Steps in README.md → "Deploy on Cloudflare Pages".
 - [x] **Domain DNS**: dmarketingzone.com points to Cloudflare Pages (16 Dec 2026).
-- [ ] **www redirect**: add a Cloudflare Redirect Rule so www.dmarketingzone.com goes to dmarketingzone.com (301).
+- [ ] **www redirect**: add a Cloudflare Redirect Rule so www.dmarketingzone.com goes to dmarketingzone.com (301). Checked 22 Dec 2026: www still shows the site without redirecting.
 - [ ] **Google Search Console**: add the domain and submit https://dmarketingzone.com/sitemap-index.xml.
 - [ ] **Privacy Policy**: general template only. Have it reviewed, then fill the analytics and retention placeholders. (Date set to 16 Dec 2026.)
 
