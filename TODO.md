@@ -15,7 +15,7 @@ Last updated: 22 Dec 2026 (senior review: SEO, speed, accessibility and security
 - [x] **Web3Forms access key**: form "DMarketing Zone Contact" sends to the agency Gmail; key set in Cloudflare Pages as `PUBLIC_WEB3FORMS_KEY` (16 Dec 2026, tested).
 - [x] **Hosting**: Cloudflare Pages, connected to this GitHub repo (chosen 25 Nov 2026). Steps in README.md → "Deploy on Cloudflare Pages".
 - [x] **Domain DNS**: dmarketingzone.com points to Cloudflare Pages (16 Dec 2026).
-- [ ] **www redirect**: add a Cloudflare Redirect Rule so www.dmarketingzone.com goes to dmarketingzone.com (301). Checked 22 Dec 2026: www still shows the site without redirecting.
+- [x] **www redirect**: Cloudflare Redirect Rule "Redirect www to dmarketingzone.com" (301, keeps path and query), added 25 Dec 2026 and tested.
 - [ ] **Google Search Console**: add the domain and submit https://dmarketingzone.com/sitemap-index.xml.
 - [ ] **Privacy Policy**: general template only. Have it reviewed, then fill the analytics and retention placeholders. (Date set to 16 Dec 2026.)
 
