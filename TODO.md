@@ -30,7 +30,7 @@ Last updated: 22 Dec 2026 (senior review: SEO, speed, accessibility and security
 - [ ] **Contact form budget ranges**: confirm the drafted ranges (`src/content/contact.ts`).
 - [ ] **Ramadan & Eid 2027 package** (page shows "Custom quote" until set): full list of what's included, Early-Bird price, deadline, and number of slots only if genuinely limited (`src/content/ramadan.ts`).
 - [ ] **Case studies**: for each client, the challenge, what we did and real results (real numbers only).
-- [ ] **Fiverr agency profile URL** → `site.fiverrUrl` (makes "Rated 4.9★ from 93 reviews on Fiverr" a link).
+- [x] **Fiverr profile URL**: set in `site.fiverrUrl` (25 Dec 2026); "Rated 4.9★ from 93 reviews on Fiverr" on Home links to it.
 - [ ] **Strategy-call booking link** (e.g. Calendly), optional. Until set, "Book a Free Strategy Call" goes to /contact.
 - [ ] **Other social accounts** (LinkedIn, TikTok, YouTube, Pinterest): set `live: true` in `src/content/site.ts` when they go live.
 

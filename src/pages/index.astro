@@ -54,6 +54,7 @@ const [featuredReview, ...otherReviews] = [
             site.fiverrUrl ? (
               <a href={site.fiverrUrl} class="link-underline" rel="noopener" target="_blank">
                 {hero.proof}
+                <span class="sr-only"> (opens in a new tab)</span>
               </a>
             ) : (
               <span class="font-semibold text-neutral-dark">{hero.proof}</span>
