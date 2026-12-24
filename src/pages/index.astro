@@ -63,7 +63,7 @@ const [featuredReview, ...otherReviews] = [
       </div>
 
       <!-- Collage of real work -->
-      <div class="relative mx-auto h-[25rem] w-full max-w-md sm:h-[32rem] lg:col-span-5 lg:max-w-none" aria-label="Examples of our work">
+      <div class="relative mx-auto h-[25rem] w-full max-w-md sm:h-[32rem] lg:col-span-5 lg:max-w-none" role="group" aria-label="Examples of our work">
         <figure class="absolute top-6 left-0 w-[54%] -rotate-6 transition-transform duration-500 hover:rotate-0">
           <Image src={kanz.cover!.src} alt={kanz.cover!.alt} widths={[240, 360, 480]} sizes="(min-width: 1024px) 240px, 50vw" loading="eager" class="aspect-[4/5] w-full rounded-2xl object-cover shadow-2xl ring-4 ring-white" />
           <figcaption class="absolute top-3 left-3 rounded-full bg-white px-3 py-1 text-xs font-bold text-brand-green-dark shadow">Kanz · client</figcaption>

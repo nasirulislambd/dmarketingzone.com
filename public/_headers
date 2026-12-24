@@ -9,7 +9,15 @@
 /brand/*
   Cache-Control: public, max-age=2592000
 
+# Security headers for every page.
+# Content-Security-Policy here only blocks plugins, outside <base> tags, other sites framing
+# this site, and forms posting anywhere except this site and Web3Forms (the contact form).
+# It does not limit scripts, styles or images.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self' https://api.web3forms.com
