@@ -33,6 +33,11 @@ import zaytounWaking from '../assets/work/zaytoun-skincare/ritual-worth-waking-u
 import zaytounCertified from '../assets/work/zaytoun-skincare/certified-post.jpg';
 import zaytoun5 from '../assets/work/zaytoun-skincare/5-reasons-carousel.jpg';
 
+import olmFamilySalah from '../assets/work/our-little-muslims/family-salah.jpg';
+import olmIdentity from '../assets/work/our-little-muslims/strong-muslim-identity.jpg';
+import olmStories from '../assets/work/our-little-muslims/why-stories-carousel.jpg';
+import olmQuote from '../assets/work/our-little-muslims/children-remember-quote.jpg';
+
 export type WorkImage = { src: ImageMetadata; alt: string };
 export type Reel = { src: string; poster: string; title: string };
 export type Project = {
@@ -46,6 +51,8 @@ export type Project = {
   cover: WorkImage | null;
   gallery: WorkImage[];
   reel?: Reel;
+  /** For projects shown only as Reels (no images), e.g. Hebah. */
+  reels?: Reel[];
   label?: string;
 };
 
@@ -103,9 +110,12 @@ export const projects: Project[] = [
     filter: 'Fitness',
     summary: 'We edited Instagram Reels for Hebah, an Islamic fitness coach.',
     work: ['Instagram Reel editing'],
-    // [PLACEHOLDER] add images to src/assets/work/hebah/ and import them above
     cover: null,
     gallery: [],
+    reels: [
+      { src: '/media/reels/hebah-part-3-reel.mp4', poster: '/media/reels/hebah-part-3-reel-poster.jpg', title: 'Hebah Reel: Science Meets Sunnah, part 3' },
+      { src: '/media/reels/hebah-part-4-reel.mp4', poster: '/media/reels/hebah-part-4-reel-poster.jpg', title: 'Hebah Reel: Science Meets Sunnah, part 4' },
+    ],
   },
   {
     slug: 'our-little-muslims',
@@ -114,10 +124,17 @@ export const projects: Project[] = [
     category: 'Muslim education & parenting content',
     filter: 'Education',
     summary: 'We created content for Our Little Muslims, a Muslim education and parenting brand.',
-    work: ['Content creation'],
-    // [PLACEHOLDER] add images to src/assets/work/our-little-muslims/ and import them above
-    cover: null,
-    gallery: [],
+    work: ['Static posts', 'Carousels', 'Reels'],
+    cover: {
+      src: olmFamilySalah,
+      alt: 'Our Little Muslims post: a family praying together at home, headline The importance of family salah',
+    },
+    gallery: [
+      { src: olmIdentity, alt: 'Our Little Muslims post: a boy with a backpack holding books outside a mosque, headline Building a strong Muslim identity' },
+      { src: olmStories, alt: 'Our Little Muslims carousel cover: a mother and son reading Stories of the Prophets, headline Why stories help children connect with Islam' },
+      { src: olmQuote, alt: 'Our Little Muslims quote post: a father and son reading together, headline Children remember how Islam felt in the home' },
+    ],
+    reel: { src: '/media/reels/our-little-muslims-reel.mp4', poster: '/media/reels/our-little-muslims-reel-poster.jpg', title: 'Our Little Muslims Reel about children and salah' },
   },
   {
     slug: 'barakah-bites',

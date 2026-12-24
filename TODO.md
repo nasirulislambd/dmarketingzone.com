@@ -29,7 +29,6 @@ Last updated: 22 Dec 2026 (senior review: SEO, speed, accessibility and security
 - [ ] **Pricing**: package names and prices, or keep "Get a custom quote".
 - [ ] **Contact form budget ranges**: confirm the drafted ranges (`src/content/contact.ts`).
 - [ ] **Ramadan & Eid 2027 package** (page shows "Custom quote" until set): full list of what's included, Early-Bird price, deadline, and number of slots only if genuinely limited (`src/content/ramadan.ts`).
-- [ ] **Hebah** and **Our Little Muslims**: work visuals (on the live Work page they show as text only until images are added).
 - [ ] **Case studies**: for each client, the challenge, what we did and real results (real numbers only).
 - [ ] **Fiverr agency profile URL** → `site.fiverrUrl` (makes "Rated 4.9★ from 93 reviews on Fiverr" a link).
 - [ ] **Strategy-call booking link** (e.g. Calendly), optional. Until set, "Book a Free Strategy Call" goes to /contact.
@@ -43,6 +42,7 @@ Last updated: 22 Dec 2026 (senior review: SEO, speed, accessibility and security
 - [x] Social: Facebook, Instagram, X (@D_marketingzone)
 - [x] Testimonials: 6 real Fiverr reviews, word for word
 - [x] Portfolio: Kanz and A La Turca (client work, permission confirmed), Barakah Bites and Zaytoun Skincare (labelled concept projects), 4 Reels compressed to 1–4 MB each
+- [x] Hebah (2 Reels) and Our Little Muslims (4 posts, 1 Reel) on the Work page (client work, permission confirmed by the owner, 25 Dec 2026)
 - [x] Founder photo on the About page
 - [x] Founder bio on the About page (from the founder's own text)
 - [x] Pages: Home, Services, Work, About, Contact, Ramadan & Eid 2027, Privacy Policy, 404
