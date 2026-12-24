@@ -71,7 +71,7 @@ const groups: { id: string; title: string; intro: string; items: Project[] }[] =
                       <p class="mt-6 rounded-2xl border-l-4 border-brand-lime bg-brand-lime-tint px-4 py-3 text-sm font-semibold text-brand-green-dark">{p.label}</p>
                     )}
                   </div>
-                  {(p.cover || import.meta.env.DEV) && (
+                  {(p.cover || p.reels || import.meta.env.DEV) && (
                   <div class="lg:col-span-8">
                     {p.cover ? (
                       <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -83,6 +83,14 @@ const groups: { id: string; title: string; intro: string; items: Project[] }[] =
                         {[p.cover, ...p.gallery].map((img) => (
                           <li>
                             <Image src={img.src} alt={img.alt} widths={[240, 360, 480]} sizes="(min-width: 1024px) 240px, (min-width: 640px) 30vw, 45vw" class="aspect-[4/5] w-full rounded-2xl object-cover" />
+                          </li>
+                        ))}
+                      </ul>
+                    ) : p.reels ? (
+                      <ul class="grid max-w-xl grid-cols-2 gap-3">
+                        {p.reels.map((r) => (
+                          <li>
+                            <ReelPlayer {...r} />
                           </li>
                         ))}
                       </ul>
