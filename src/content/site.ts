@@ -33,8 +33,8 @@ export const site = {
   whatsapp: '8801614102252' as string | null,
   whatsappDisplay: '+880 1614-102252',
 
-  // [PLACEHOLDER] Fiverr agency profile URL
-  fiverrUrl: null as string | null,
+  // Fiverr profile (link given by the owner, 25 Dec 2026)
+  fiverrUrl: 'https://www.fiverr.com/s/yedPjG0' as string | null,
 
   // [PLACEHOLDER] Booking link for strategy calls (e.g. Calendly). Until set, CTAs go to /contact
   bookingUrl: null as string | null,
