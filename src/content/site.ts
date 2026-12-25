@@ -33,6 +33,9 @@ export const site = {
   whatsapp: '8801614102252' as string | null,
   whatsappDisplay: '+880 1614-102252',
 
+  // Google Analytics 4 Measurement ID (given by the owner, 25 Dec 2026). Set to null to turn analytics off.
+  ga4Id: 'G-Z45B2DYWGL' as string | null,
+
   // Fiverr profile (link given by the owner, 25 Dec 2026)
   fiverrUrl: 'https://www.fiverr.com/s/yedPjG0' as string | null,
 
