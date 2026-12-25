@@ -28,6 +28,7 @@ interface Props {
 }
 const { title, description, image = site.ogImage, noindex = false, minimalNav = false, headerCta } = Astro.props;
 
+const ga4 = import.meta.env.PROD ? site.ga4Id : null;
 const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const ogImage = image ? new URL(image, site.url).href : null;
@@ -90,6 +91,24 @@ const schema = {
     {ogImage && <meta name="twitter:image:alt" content={site.name} />}
 
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+    {/* Google Analytics 4: only on the live build, never in local preview (npm run dev). */}
+    {
+      ga4 && (
+        <>
+          <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga4}`}></script>
+          <script is:inline define:vars={{ ga4 }}>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+              dataLayer.push(arguments);
+            }
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', ga4);
+          </script>
+        </>
+      )
+    }
   </head>
   <body class="flex min-h-screen flex-col">
     <Header minimal={minimalNav} ctaLabel={headerCta?.label} ctaHref={headerCta?.href} />

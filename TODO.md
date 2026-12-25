@@ -50,7 +50,7 @@ Last updated: 22 Dec 2026 (senior review: SEO, speed, accessibility and security
 
 ## 4. Later
 
-- [ ] Analytics: Google Analytics 4 ID (or a privacy-friendly tool). Update the Privacy Policy when added.
+- [x] Analytics: Google Analytics 4 (G-Z45B2DYWGL) on every page, live build only; Privacy Policy updated (25 Dec 2026).
 - [ ] Meta Pixel: only after Meta Business Manager is set up under the agency name.
 - [ ] Individual case study pages at `/work/<slug>` once case study details are ready.
 - [ ] Lighthouse check after the site is live.
